@@ -12,6 +12,7 @@ Hands-on machine learning notebooks for students. Work through the labs in order
 | 03 | `03-Logistic-Regression/` | `Logistic_Regression_Simple.ipynb` | Classify tumours as malignant or not, the quick version | Built into scikit-learn |
 | | | `Week_1_Day_2_Logistic_Regression.ipynb` | The same problem in depth: sigmoid, training, prediction | Built into scikit-learn |
 | 04 | `04-K-Means-Clustering/` | `k-means-clustering.ipynb` | Group mall customers and countries into clusters | `Mall_Customers.csv`, `Country-data.csv` |
+| 05 | [`05-Model-Deployment/`](05-Model-Deployment/README.md) | `Titanic-Model-Training.ipynb` | Train a model, build an API and a web page for it, and host them online | `titanic.csv` |
 
 All data files are in the repo. You don't need to download anything else.
 
